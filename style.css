@@ -1,0 +1,53 @@
+:root {
+  --bg-color: #f0f2f5;        /* Background ของ body */
+  --board-bg: url('https://i.imgur.com/y6lFzF9.png'); /* Board background */
+  --card-color: #fff;          /* Task card, input-section, stat-card */
+  --text-color: #333;          /* สีตัวอักษรทั่วไป */
+  --header-bg: #0077b6;
+  --button-bg: #0077b6;
+  --button-hover: #023e8a;
+  --input-bg: #fff;            /* สี background ของ input/select */
+  --input-border: #ccc;
+}
+
+body.dark {
+  --bg-color: #1c1c1c;
+  --board-bg: #2c2c2c;
+  --card-color: #2c2c2c;
+  --text-color: #f5f5f5;
+  --header-bg: #0d3b66;
+  --button-bg: #0d3b66;
+  --button-hover: #073763;
+  --input-bg: #2c2c2c;
+  --input-border: #555;
+}
+
+/* ใช้ตัวแปรในทุกส่วน */
+body {
+  background: var(--bg-color) var(--board-bg) no-repeat center top;
+  color: var(--text-color);
+  transition: all 0.3s ease;
+}
+
+header {
+  background: var(--header-bg);
+  color: var(--text-color);
+  transition: all 0.3s ease;
+}
+
+input, select {
+  background-color: var(--input-bg);
+  color: var(--text-color);
+  border: 1px solid var(--input-border);
+  transition: all 0.3s ease;
+}
+
+.input-section, .stat-card, .task-card {
+  background-color: var(--card-color);
+  color: var(--text-color);
+  transition: all 0.3s ease;
+}
+
+button {
+  transition: all 0.3s ease;
+}
